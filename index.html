@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.tailwindcss.com/"></script>
+  <title>Frontend Mentor | Results summary component</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <!-- <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> -->
+</head>
+<body class="bg-[#c8c7ffff] h-screen flex items-center justify-center " style="font-family: Hanken Grotesk, sans-serif;">
+  
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+
+  <section class="bg-white rounded-4xl">
+    <!-- <div class="@container h-auto bg-[#2e2be9ff]">
+      <h1>Your Result</h1>
+      <div class="p-8 bg-[#303b5aff] w-50 rounded-circle">
+        <h1>76</h1>
+        <p>of 100</p>
+      </div>
+    </div> -->
+    <div class="grid lg:grid-cols-2 md:grid-cols-2 grid-cols-1">
+      <div class="bg-[#2e2be9ff] w-80 rounded-4xl py-8 flex flex-col items-center lg:space-y-10 space-y-6">
+        <h1 class="text-2xl text-white">Your Result</h1>
+      <div class="lg:w-40 lg:h-40 w-30 h-30 rounded-full bg-[#4e21caff] flex flex-col items-center justify-center space-y-1">
+        <h1 class="text-5xl font-bold text-white">76</h1>
+        <p class="text-gray-400">of 100</p>
+      </div>
+        <div class="text-center text-white flex-grow flex flex-col justify-center px-6 gap-4">
+    <h1 class="text-2xl font-bold text-gray-100">Great</h1>
+    <p class="text-gray-400 text-lg leading-relaxed">
+      You scored higher than 65% of the people who have taken these tests.
+    </p>
+  </div>
+      </div>
+      <div class="bg-white w-80 h-auto py-8 px-8 rounded-r-4xl space-y-10">
+        <h1 class="text-2xl font-bold">Summary</h1>
+        <div class="grid grid-rows-4 gap-5">
+          <div class="bg-[#fff6f7] py-3 rounded-xl">
+            <div class="flex justify-between px-2 text-[#ff5757ff]">
+              <div class="flex items-center gap-2"> 
+                <img src="./assets/images/icon-reaction.svg" alt="reaction">
+                <h1 class="font-semibold">Reaction</h1>
+              </div>
+              <div class="flex justify-end px-2">
+                <h1><span class="font-bold">80</span> / 100</h1>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#FFFAF4] py-3 rounded-xl">
+            <div class="flex justify-between px-2 text-[#ffb01fff]">
+              <div class="flex items-center gap-2"> 
+                <img src="./assets/images/icon-memory.svg" alt="memory">
+                <h1 class="font-semibold">Memory</h1>
+              </div>
+              <div class="flex justify-end px-2">
+                <h1><span class="font-bold">92</span> / 100</h1>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#F2FDF9] py-3 rounded-xl">
+            <div class="flex justify-between px-2 text-[#00bd91ff]">
+              <div class="flex items-center gap-2"> 
+                <img src="./assets/images/icon-verbal.svg" alt="verbal">
+                <h1 class="font-semibold">Verbal</h1>
+              </div>
+              <div class="flex justify-end px-2">
+                <h1><span class="font-bold">61</span> / 100</h1>
+              </div>
+            </div>
+          </div>
+           <div class="bg-[#F4F4FE] py-3 rounded-xl">
+            <div class="flex justify-between px-2 text-[#1125d4ff]">
+              <div class="flex items-center gap-2"> 
+                <img src="./assets/images/icon-visual.svg" alt="visual">
+                <h1 class="font-semibold">Visual</h1>
+              </div>
+              <div class="flex justify-end px-2">
+                <h1><span class="font-bold">63</span> / 100</h1>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-white">
+          <button class="w-full p-3 bg-black rounded-4xl hover:bg-[#2421ca]">Continue</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
